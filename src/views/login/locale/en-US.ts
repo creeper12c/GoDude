@@ -1,0 +1,31 @@
+export default {
+  'login.form.title': 'Administrator login',
+  'login.form.subtitle':
+    'Log in to the campus intelligent travel safety monitoring system',
+  'login.form.userName.errMsg': 'Username cannot be empty',
+  'login.form.password.errMsg': 'Password cannot be empty',
+  'login.form.captcha.errMsg': 'Captcha cannot be empty',
+  'login.form.login.errMsg': 'Login error, refresh and try again',
+  'login.form.login.success': 'welcome to use',
+  'login.form.getCaptcha.success':
+    'Successfully sent verification code, please check your email🤗',
+  'login.form.getCaptcha.errMsg': 'Sending verification code failed, please check your email address🤔',
+  'login.form.userName.placeholder': 'Please enter your account number',
+  'login.form.password.placeholder': 'Please enter password',
+  'login.form.captcha.placeholder': 'Please enter the verification code',
+  'login.form.rememberPassword': 'Remember password',
+  'login.form.forgetPassword': 'Forgot password',
+  'login.form.login': 'login',
+  'login.form.register': 'register account',
+  'login.banner.slogan1': 'Intelligent map positioning',
+  'login.banner.subSlogan1': 'Protect every student’s travel safety',
+  'login.banner.slogan2': 'Smart travel solution',
+  'login.banner.subSlogan2':
+    'Provide a variety of campus smart travel solutions',
+  'login.banner.slogan3': 'Smart travel Q&A',
+  'login.banner.subSlogan3': 'Make every trip more interesting',
+  'login.banner.slogan4': 'Smart travel analysis',
+  'login.banner.subSlogan4': 'Make full use of every travel record',
+  'login.banner.slogan5': 'Group travel announcement',
+  'login.banner.subSlogan5': 'Make group travel on campus more worry-free',
+};
